@@ -1,0 +1,90 @@
+{
+  "dataLabel": "Synthetic. Generated in analyze.py. Not UI Health records.",
+  "seed": 20261116,
+  "n": 2400,
+  "discrepancies": 105,
+  "discrepancyRateLabel": "4.4%",
+  "byShift": [
+    {
+      "n": 1100,
+      "discrepancies": 31,
+      "rate": 0.028181818181818183,
+      "rateLabel": "2.8%",
+      "shift": "Day"
+    },
+    {
+      "n": 748,
+      "discrepancies": 23,
+      "rate": 0.03074866310160428,
+      "rateLabel": "3.1%",
+      "shift": "Evening"
+    },
+    {
+      "n": 552,
+      "discrepancies": 51,
+      "rate": 0.09239130434782608,
+      "rateLabel": "9.2%",
+      "shift": "Night"
+    }
+  ],
+  "byTest": [
+    {
+      "testType": "CBC",
+      "n": 826,
+      "median": 45.0,
+      "q1": 40.0,
+      "q3": 51.0,
+      "medianLabel": "45",
+      "iqrLabel": "40\u201351"
+    },
+    {
+      "testType": "BMP",
+      "n": 669,
+      "median": 56.0,
+      "q1": 48.0,
+      "q3": 62.0,
+      "medianLabel": "56",
+      "iqrLabel": "48\u201362"
+    },
+    {
+      "testType": "Urinalysis",
+      "n": 389,
+      "median": 40.0,
+      "q1": 36.0,
+      "q3": 46.0,
+      "medianLabel": "40",
+      "iqrLabel": "36\u201346"
+    },
+    {
+      "testType": "Blood culture",
+      "n": 211,
+      "median": 178.0,
+      "q1": 161.0,
+      "q3": 200.0,
+      "medianLabel": "178",
+      "iqrLabel": "161\u2013200"
+    },
+    {
+      "testType": "Coagulation",
+      "n": 305,
+      "median": 71.0,
+      "q1": 63.0,
+      "q3": 81.0,
+      "medianLabel": "71",
+      "iqrLabel": "63\u201381"
+    }
+  ],
+  "chiSquare": 40.61,
+  "degreesOfFreedom": 2,
+  "pValueLabel": "1.517e-09",
+  "testName": "Pearson chi-square test of labeling discrepancy by shift",
+  "comparison": "Night-shift labeling discrepancies were 51 of 552 specimens (9.2%), against 31 of 1100 on the day shift (2.8%). Pearson chi-square test of labeling discrepancy by shift: chi-square = 40.61, df = 2, p = 1.517e-09.",
+  "charts": {
+    "discrepancy": "/artifacts/lab-operations/discrepancy-by-shift.png",
+    "tat": "/artifacts/lab-operations/tat-by-test.png"
+  },
+  "files": {
+    "csv": "/artifacts/lab-operations/specimens.csv",
+    "script": "/artifacts/lab-operations/analyze.py"
+  }
+}

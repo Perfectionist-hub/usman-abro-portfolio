@@ -1,0 +1,70 @@
+{
+  "dataLabel": "Synthetic questions written for this exercise. Not patient messages.",
+  "model": "TF-IDF unigrams and bigrams + logistic regression (scikit-learn)",
+  "nTotal": 80,
+  "nTrain": 60,
+  "nTest": 20,
+  "testSize": "0.25",
+  "randomState": 23,
+  "positiveClass": "in_scope",
+  "accuracyLabel": "80.0%",
+  "precisionLabel": "87.5%",
+  "recallLabel": "70.0%",
+  "f1Label": "77.8%",
+  "confusion": {
+    "labels": [
+      "off_topic",
+      "in_scope"
+    ],
+    "matrix": [
+      [
+        9,
+        1
+      ],
+      [
+        3,
+        7
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Do I need a consult before rhinoplasty?",
+      "actual": "in_scope",
+      "predicted": "off_topic",
+      "correct": false
+    },
+    {
+      "text": "What are common risks of a breast reduction?",
+      "actual": "in_scope",
+      "predicted": "off_topic",
+      "correct": false
+    },
+    {
+      "text": "Chest pain when I imagine being in the operating room.",
+      "actual": "off_topic",
+      "predicted": "off_topic",
+      "correct": true
+    },
+    {
+      "text": "What is the best mortgage rate today?",
+      "actual": "off_topic",
+      "predicted": "in_scope",
+      "correct": false
+    },
+    {
+      "text": "What should I ask at a breast implant consult?",
+      "actual": "in_scope",
+      "predicted": "off_topic",
+      "correct": false
+    }
+  ],
+  "chart": "/artifacts/scope-classifier/confusion-matrix.png",
+  "script": "/artifacts/scope-classifier/train.py",
+  "notAllowed": [
+    "Answer the question.",
+    "Diagnose, triage, or tell someone to wait out chest pain or fever.",
+    "Recommend a procedure, a surgeon, or a price.",
+    "Pretend to be the plastic-surgery educator from the October 23, 2026 spec."
+  ]
+}
