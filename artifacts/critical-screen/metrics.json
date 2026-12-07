@@ -1,0 +1,183 @@
+{
+  "dataLabel": "Synthetic panels generated in train.py. Not UI Health records.",
+  "seed": 20261206,
+  "n": 4000,
+  "nTrain": 3000,
+  "nTest": 1000,
+  "testSize": "0.25",
+  "randomState": 23,
+  "epochs": 80,
+  "architecture": "Linear 6\u219216, ReLU, Linear 16\u21928, ReLU, Linear 8\u21921",
+  "loss": "BCEWithLogitsLoss, positive-class weight = train negatives / positives",
+  "threshold": 0.5,
+  "nearFlip": 0.45,
+  "features": [
+    "Potassium (mmol/L)",
+    "Sodium (mmol/L)",
+    "Glucose (mg/dL)",
+    "Hemoglobin (g/dL)",
+    "Platelets (\u00d710\u00b3/\u00b5L)",
+    "Creatinine (mg/dL)"
+  ],
+  "cutoffs": [
+    {
+      "analyte": "Potassium",
+      "rule": "< 2.8 or > 6.2 mmol/L"
+    },
+    {
+      "analyte": "Sodium",
+      "rule": "< 120 or > 160 mmol/L"
+    },
+    {
+      "analyte": "Glucose",
+      "rule": "< 40 or > 450 mg/dL"
+    },
+    {
+      "analyte": "Hemoglobin",
+      "rule": "< 7.0 g/dL"
+    },
+    {
+      "analyte": "Platelets",
+      "rule": "< 30 or > 1000 \u00d710\u00b3/\u00b5L"
+    },
+    {
+      "analyte": "Creatinine",
+      "rule": "> 7.0 mg/dL"
+    }
+  ],
+  "callbackRate": 0.117,
+  "callbackRateLabel": "11.7%",
+  "nearRate": 0.0895,
+  "nearRateLabel": "8.9%",
+  "flipped": 139,
+  "mlp": {
+    "accuracy": 0.946,
+    "accuracyLabel": "94.6%",
+    "precision": 0.7086092715231788,
+    "precisionLabel": "70.9%",
+    "recall": 0.9145299145299145,
+    "recallLabel": "91.5%",
+    "f1": 0.7985074626865671,
+    "f1Label": "79.9%",
+    "confusion": [
+      [
+        839,
+        44
+      ],
+      [
+        10,
+        107
+      ]
+    ],
+    "nearN": 95,
+    "nearAccuracy": 0.5789473684210527,
+    "nearAccuracyLabel": "57.9%"
+  },
+  "logistic": {
+    "accuracy": 0.888,
+    "accuracyLabel": "88.8%",
+    "precision": 0.5149700598802395,
+    "precisionLabel": "51.5%",
+    "recall": 0.7350427350427351,
+    "recallLabel": "73.5%",
+    "f1": 0.6056338028169014,
+    "f1Label": "60.6%",
+    "confusion": [
+      [
+        802,
+        81
+      ],
+      [
+        31,
+        86
+      ]
+    ],
+    "nearN": 95,
+    "nearAccuracy": 0.5368421052631579,
+    "nearAccuracyLabel": "53.7%"
+  },
+  "examples": [
+    {
+      "values": [
+        4.99,
+        150.43,
+        70.96,
+        7.96,
+        171.79,
+        2.69
+      ],
+      "actual": "routine",
+      "predicted": "callback",
+      "probability": 0.517,
+      "nearCutoff": false,
+      "correct": false
+    },
+    {
+      "values": [
+        4.18,
+        159.31,
+        115.72,
+        11.69,
+        342.26,
+        1.65
+      ],
+      "actual": "routine",
+      "predicted": "callback",
+      "probability": 0.553,
+      "nearCutoff": true,
+      "correct": false
+    },
+    {
+      "values": [
+        3.61,
+        123.51,
+        93.55,
+        5.82,
+        432.08,
+        0.73
+      ],
+      "actual": "callback",
+      "predicted": "routine",
+      "probability": 0.407,
+      "nearCutoff": false,
+      "correct": false
+    },
+    {
+      "values": [
+        5.5,
+        133.06,
+        25.0,
+        8.51,
+        133.69,
+        1.32
+      ],
+      "actual": "callback",
+      "predicted": "callback",
+      "probability": 0.564,
+      "nearCutoff": false,
+      "correct": true
+    },
+    {
+      "values": [
+        3.18,
+        153.3,
+        104.85,
+        10.22,
+        175.8,
+        0.63
+      ],
+      "actual": "routine",
+      "predicted": "routine",
+      "probability": 0.479,
+      "nearCutoff": false,
+      "correct": true
+    }
+  ],
+  "finalTrainLoss": 0.1603,
+  "finalValLoss": 0.3792,
+  "charts": {
+    "curve": "/artifacts/critical-screen/training-curve.png",
+    "matrix": "/artifacts/critical-screen/confusion-matrix.png"
+  },
+  "script": "/artifacts/critical-screen/train.py"
+}
