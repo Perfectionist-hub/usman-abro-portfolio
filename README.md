@@ -2,7 +2,9 @@
 
 A single-page portfolio for graduate study in data analytics and artificial intelligence, after a neuroscience degree and clinical laboratory work at UI Health.
 
-Live site: [https://perfectionist-hub.github.io/usman-abro-portfolio/](https://perfectionist-hub.github.io/usman-abro-portfolio/)
+Portfolio site to submit: [https://perfectionist-hub.github.io/](https://perfectionist-hub.github.io/)
+
+The same site is also published at [https://perfectionist-hub.github.io/usman-abro-portfolio/](https://perfectionist-hub.github.io/usman-abro-portfolio/). The repository page, [https://github.com/Perfectionist-hub/usman-abro-portfolio](https://github.com/Perfectionist-hub/usman-abro-portfolio), is the code. It is not the portfolio link.
 
 ## What is on the page
 
