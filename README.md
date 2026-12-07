@@ -8,7 +8,7 @@ The same site is also published at [https://perfectionist-hub.github.io/usman-ab
 
 ## What is on the page
 
-- Professional bio, personal value proposition, and target audience
+The page follows the course portfolio outline in this order: Professional Bio, Value Proposition and Audience, and Artifacts. Each artifact uses the artifact-information template: Artifact Title, Introduction, Artifact Description, Objective, Process, Tools and Tech used, Value Proposition of the Artifact, Unique value, Relevance, and References.
 - Artifact 1 — student poster reading Capizzi et al., *Neuron* 2022, on NUMA1 and axonal growth
 - Artifact 2 — specification for a constrained plastic-surgery education chatbot
 - Artifact 3 — synthetic laboratory operations table and a chi-square test of labeling discrepancies by shift
